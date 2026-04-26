@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  padding: 15px 30px;
+}
+
+.logo {
+  color: white;
+  margin: 0;
+}
+
+.links a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.links a:hover {
+  color: #00bcd4;
+}
+
+/* Page content */
+.container {
+  padding: 30px;
+  text-align: center;
+}
